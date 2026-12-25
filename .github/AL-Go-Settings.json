@@ -7,6 +7,7 @@
   "runs-on": "ubuntu-latest",
   "UseCompilerFolder": true,
   "doNotPublishApps": true,
+  "doNotSignApps": false,
   "trustedSigning": {
     "Account": "freddy-dk",
     "Endpoint": "https://neu.codesigning.azure.net",
