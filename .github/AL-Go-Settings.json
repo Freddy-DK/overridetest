@@ -1,6 +1,6 @@
 {
-  "$schema": "https://raw.githubusercontent.com/microsoft/AL-Go-Actions/v8.2/.Modules/settings.schema.json",
+  "$schema": "https://raw.githubusercontent.com/Freddy-DK/AL-Go/SignOnLinux/Actions/.Modules/settings.schema.json",
   "type": "PTE",
-  "templateUrl": "https://github.com/microsoft/AL-Go-PTE@main",
-  "templateSha": "62683d6c71618bc3249ff55a950fd8ab3a380925"
+  "templateUrl": "https://github.com/Freddy-DK/AL-Go@SignOnLinux",
+  "templateSha": "e3bf58bb4d6f338b62b0909977838cbe53cfa390"
 }
