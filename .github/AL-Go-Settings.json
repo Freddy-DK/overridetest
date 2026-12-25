@@ -6,5 +6,10 @@
   "GitHubRunner": "ubuntu-latest",
   "runs-on": "ubuntu-latest",
   "UseCompilerFolder": true,
-  "doNotPublishApps": true
+  "doNotPublishApps": true,
+  "trustedSigning": {
+    "Account": "freddy-dk",
+    "Endpoint": "https://neu.codesigning.azure.net",
+    "CertificateProfile": "freddy-public-signing"
+  }
 }
